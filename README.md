@@ -6,7 +6,7 @@ Pipeline de engenharia e análise de dados em nuvem, a custo zero, sobre violên
 - **Tema 6:** Monitoramento de Segurança Pública e Feminicídio Interseccional
 - **ODS:** 5 (Igualdade de Gênero) e 18 (Igualdade Étnico-Racial)
 - **Integrantes:** _(Heverton Fortunato,Igor Ribeiro,Lácio Machado,Maria Eduarda Alexandria,Queiza Sâmylle)_
-- **Dashboard online:** _(colar aqui o link público do Streamlit Cloud)_
+- **Dashboard online:** _(https://feminicidio-interseccional-uekwgqxyc7axrk3qgyhxhk.streamlit.app/)_
 
 ---
 
