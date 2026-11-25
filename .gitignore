@@ -1,0 +1,21 @@
+# segredos
+.env
+secrets.toml
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+tf_leitura/
+
+# dados brutos 
+dados.brutos/
+BancoVDE*
+Mortalidade_Geral*
+06_VIOLENCIA_CONTRA_MULHER_2025.xlsx
+
+# temporarios
+.ipynb_checkpoints/
+__pycache__/
+
+# notebook
+!bancovde.ipynb
