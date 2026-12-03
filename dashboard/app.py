@@ -174,12 +174,11 @@ else:
         g_map["lon"] = g_map["uf"].map(lambda u: COORD.get(u, (None, None))[1])
         g_map = g_map.dropna(subset=["lat", "lon"])
         fig_map = px.scatter_geo(g_map, lat="lat", lon="lon", size="qtd", hover_name="uf",
-                                 hover_data={"qtd": True, "lat": False, "lon": False},
-                                 color_discrete_sequence=[ACENTO], size_max=40)
+        hover_data={"qtd": True, "lat": False, "lon": False},
+        color_discrete_sequence=[ACENTO], size_max=40)
         fig_map.update_traces(marker=dict(opacity=0.65, line=dict(width=0.5, color="white")))
         fig_map.update_geos(scope="south america", lataxis_range=[-35, 6], lonaxis_range=[-75, -33],
-                            showcountries=True, countrycolor="#C9C5D3", showland=True,
-                            landcolor="#F4F2F7", showocean=True, oceancolor="#FFFFFF",
-                            showframe=False)
+        showcountries=True, countrycolor="#C9C5D3", showland=True, 
+        landcolor="#F4F2F7", showocean=True, oceancolor="#FFFFFF", showframe=False)
         fig_map.update_layout(height=600, margin=dict(l=0, r=0, t=10, b=0))
         st.plotly_chart(fig_map, width="stretch")
